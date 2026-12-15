@@ -1,3 +1,7 @@
+<div align="center">
+  <img src="./assets/banner.png" alt="ScreenMind banner" width="100%" />
+</div>
+
 # ScreenMind
 
 **Privacy-first local AI & OCR Personal Memory engine.**
