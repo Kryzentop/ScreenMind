@@ -1,6 +1,10 @@
 <div align="center">
   <img src="./assets/banner.png" alt="ScreenMind banner" width="100%" />
 </div>
+<p align="center">
+  <a href="https://github.com/Kryzentop/ScreenMind/actions/workflows/ci.yml"><img src="https://github.com/Kryzentop/ScreenMind/actions/workflows/ci.yml/badge.svg" alt="ScreenMind CI" /></a>
+</p>
+
 
 # ScreenMind
 
