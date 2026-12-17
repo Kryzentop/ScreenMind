@@ -180,3 +180,12 @@ python3 -m unittest discover -s tests -v
 ## License
 
 MIT License — Copyright (c) 2026 Edgar / Kryzentop. See [LICENSE](LICENSE).
+
+## Developer Shortcuts (`Makefile`)
+
+```bash
+make ocr     # Compile Apple Vision OCR helper
+make test    # Run full unittest suite
+make stats   # Inspect local memory index stats
+make clean   # Remove caches & build artifacts
+```
