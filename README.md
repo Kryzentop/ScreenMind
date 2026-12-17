@@ -10,7 +10,7 @@
 
 **Privacy-first local AI & OCR Personal Memory engine.**
 
-ScreenMind indexes your screenshots, Markdown notes, source code, plain text, and PDFs into a single local SQLite + FTS5 database — zero cloud uploads, zero Python third-party dependencies, and optional native macOS Apple `Vision` OCR + local `Ollama` RAG Q&A.
+ScreenMind indexes your screenshots, Markdown notes, source code, plain text, and PDFs into a single local SQLite + FTS5 database — zero cloud uploads, zero Python third-party dependencies, and optional native macOS Apple `Vision` OCR + local `Ollama` RAG Q&A. 
 
 ---
 
