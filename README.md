@@ -65,6 +65,14 @@ ScreenMind indexes your screenshots, Markdown notes, source code, plain text, an
 
 ---
 
+
+### Install via Homebrew
+
+```bash
+brew tap Kryzentop/tap
+brew install screenmind
+```
+
 ## Quick Start
 
 ### Run directly (no install required)
